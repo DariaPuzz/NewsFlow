@@ -1,0 +1,41 @@
+:root {
+  /* палитра */
+  --c-bg:        #121b30;
+  --c-bg-2:      #13132a;
+  --c-surface:   rgba(53, 53, 53, 0.04);
+  --c-surface-2: rgba(255, 255, 255, 0.10);
+  --c-border:    rgba(70, 82, 90, 0.281);
+  --c-border-2:    rgba(72, 171, 237, 0.647);
+
+  --c-text:      #f5f5ff;
+  --c-muted:     #a0a0c0;
+
+  --c-accent:    #359dff;
+  --c-accent-2:    #c68b8b;
+  --c-success:   #4ade80;
+
+  --grad-hero: linear-gradient(135deg, #4999c4 0%, #55aeea 50%, #0073a4 100%);
+  --grad-text: linear-gradient(135deg, #359dff 0%, #64bcf7 50%, #359dff 100%);
+  --grad-hero-dark: linear-gradient(135deg, #016793 0%, #468ab8 50%, #014562 100%);
+
+  /* геометрия */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+
+  /* типографика */
+  --f-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --f-display: "Space Grotesk", var(--f-sans);
+
+  /* эффекты */
+  --shadow-sm: 0 4px 14px rgba(0,0,0,.25);
+  --shadow-md: 0 12px 40px rgba(92, 157, 255, 0.244);
+  --shadow-lg: 0 24px 80px rgba(92, 122, 255, 0.25);
+
+  --blur: 14px;
+
+  /* motion */
+  --t-fast: 0.2s ease-in;
+  --t-med:  0.4s ease-out;
+}

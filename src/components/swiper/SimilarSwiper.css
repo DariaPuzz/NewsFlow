@@ -1,0 +1,110 @@
+/* !important необходимы для переопределения стилей библиотеки Swiper */
+
+.slider {
+  margin-top: 1.5rem;
+}
+
+.swiper {
+  padding-bottom: 6rem !important;
+}
+
+.swiper-wrapper {
+  align-items: stretch !important;
+}
+
+.swiper-slide .card {
+  height: 100% !important;
+}
+
+.swiper-pagination-bullet {
+  background: var(--c-muted) !important;
+  opacity: 0.5 !important;
+}
+.swiper-pagination-bullet-active {
+  background: var(--c-accent) !important;
+  opacity: 1;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  height: 2rem !important;
+  width: 2rem !important;
+  position: absolute !important;
+  top: 90% !important;
+  right: var(--swiper-navigation-sides-offset, 45%) !important;
+  background: var(--c-accent) !important;
+  padding: 0.5rem !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+
+.swiper-button-next {
+  right: calc(50% - 3rem) !important;
+}
+
+.swiper-button-prev {
+  left: calc(50% - 3rem) !important;
+}
+
+@media (max-width: 374px) {
+  .swiper {
+    padding-bottom: 6rem !important;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 86% !important;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 480px) {
+  .swiper {
+    padding-bottom: 6rem !important;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 89% !important;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .swiper {
+    padding-bottom: 6rem !important;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 90% !important;
+    padding: 0.4rem !important;
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 0.7rem !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1023px) {
+  .swiper {
+    padding-bottom: 5.5rem !important;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 90% !important;
+    padding: 0.4rem !important;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .swiper {
+    padding-bottom: 5.5rem !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiper {
+    padding-bottom: 6rem !important;
+  }
+}

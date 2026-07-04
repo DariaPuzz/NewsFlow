@@ -1,0 +1,212 @@
+.detail {
+  padding: 2rem 0 5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.detail-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--c-muted);
+  margin-bottom: 1.5rem;
+  transition: color var(--t-fast);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.detail-back:hover {
+  color: var(--c-text);
+}
+
+.detail-hero {
+  border-radius: var(--r-md);
+  overflow: hidden;
+  aspect-ratio: 21/9;
+  margin-bottom: 1.8rem;
+  position: relative;
+  width: 100%;
+}
+
+.detail-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.detail-title {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.detail-meta {
+  display: flex;
+  gap: 1.2rem;
+  color: var(--c-muted);
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.detail-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.detail-content p {
+  margin-bottom: 1rem;
+  word-break: break-all;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+
+.similar {
+  margin-top: 3rem;
+  width: 100%;
+}
+
+@media (max-width: 374px) {
+  .detail {
+    padding: 1rem 0 3rem;
+  }
+
+  .detail-back {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+
+  .detail-hero {
+    aspect-ratio: 16/9;
+    margin-bottom: 1.2rem;
+  }
+
+  .detail-meta {
+    gap: 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .detail-content .svg-container {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+
+  .detail-actions {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .detail-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .similar {
+    margin-top: 2rem;
+  }
+
+  .similar h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 480px) {
+  .detail {
+    padding: 1.2rem 0 3.5rem;
+  }
+
+  .detail-back {
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .detail-hero {
+    aspect-ratio: 16/9;
+    margin-bottom: 1.4rem;
+  }
+
+  .detail-meta {
+    gap: 0.9rem;
+    font-size: 0.9rem;
+  }
+
+  .detail-content .svg-container {
+    width: 1.3rem;
+    height: 1.3rem;
+  }
+
+  .detail-actions {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .detail-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .similar {
+    margin-top: 2.2rem;
+  }
+
+  .similar h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1.1rem;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .detail {
+    padding: 1.5rem 0 4rem;
+  }
+
+  .detail-hero {
+    aspect-ratio: 21/9;
+    margin-bottom: 1.6rem;
+  }
+
+  .detail-meta {
+    gap: 1rem;
+  }
+
+  .detail-actions {
+    gap: 0.8rem;
+  }
+
+  .similar {
+    margin-top: 2.5rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1023px) {
+  .detail {
+    padding: 1.8rem 0 4.5rem;
+  }
+
+  .detail-hero {
+    margin-bottom: 1.8rem;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .detail {
+    padding: 2rem 0 5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .detail {
+    padding: 2rem 0 5rem;
+    max-width: 75rem;
+    margin: 0 auto;
+  }
+}

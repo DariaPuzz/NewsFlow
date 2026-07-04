@@ -1,0 +1,236 @@
+.feed-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 0 1.2rem;
+  flex-wrap: wrap;
+}
+
+.search-form {
+  display: flex;
+  flex-direction: row;
+  gap: 0.7rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+  width: 100%;
+}
+
+.search-form .input {
+  flex: 1;
+  min-width: 12.5rem;
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-sm);
+  color: var(--c-bg);
+}
+
+.chips {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.chip {
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 80px;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  font-size: 0.9rem;
+  transition: all var(--t-fast);
+  cursor: pointer;
+  color: var(--c-muted);
+}
+
+.chip:hover {
+  background: var(--c-surface-2);
+}
+
+.chip.active {
+  background: var(--grad-hero);
+  border-color: transparent;
+  color: var(--c-text);
+}
+
+.grid {
+  display: grid;
+  gap: 1.3rem;
+  grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr));
+  margin: 2rem 0;
+}
+
+.load-more {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.load-more .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.empty {
+  text-align: center;
+  padding: 3rem 1.2rem;
+  color: var(--c-muted);
+}
+
+.empty:hover {
+  border-color: var(--c-muted);
+}
+
+.vpn-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+  backdrop-filter: blur(4px);
+}
+
+.vpn-modal {
+  background: var(--c-bg);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+  padding: 2.5rem;
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.3s ease;
+}
+
+.vpn-modal .alert-sign {
+  font-size: 2rem;
+  margin-bottom: 0;
+}
+
+.vpn-modal p {
+  color: var(--c-muted);
+  margin-bottom: 1.5rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 374px) {
+  .feed-head {
+    padding: 1rem 0 0.7rem;
+    gap: 0.6rem;
+  }
+
+  .search-form {
+    gap: 0.5rem;
+  }
+
+  .search-form .input {
+    min-width: unset;
+    width: 100%;
+    font-size: 0.8rem;
+    flex: 4;
+  }
+
+  .search-form .btn {
+    flex: 1;
+  }
+
+  .chips {
+    gap: 0.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1rem 0;
+  }
+
+  .load-more {
+    padding: 1rem 0;
+  }
+
+  .vpn-modal h3 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 480px) {
+  .feed-head {
+    padding: 1.2rem 0 1rem;
+    gap: 0.7rem;
+  }
+
+  .search-form .input {
+    min-width: unset;
+    width: 100%;
+    font-size: 0.9rem;
+    flex: 3;
+  }
+
+  .search-form .btn {
+    flex: 1;
+  }
+
+  .chips {
+    gap: 0.5rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+    margin: 1.2rem 0;
+  }
+
+  .load-more {
+    padding: 1.2rem 0;
+  }
+
+  .empty {
+    padding: 2rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 1023px) {
+  .feed-head {
+    padding: 1.5rem 0 1.1rem;
+  }
+
+  .chips {
+    gap: 0.5rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 1.2rem;
+    margin: 1.5rem 0;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .feed-head {
+    padding: 1.7rem 0 1.2rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(16.2rem, 1fr));
+    gap: 1.3rem;
+  }
+}
